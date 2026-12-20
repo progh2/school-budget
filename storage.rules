@@ -1,0 +1,22 @@
+rules_version = '2';
+// fileBackend: 'storage' 로 쓸 때만 필요합니다 (Blaze 요금제).
+// Storage 규칙에서는 Firestore 명단을 읽으려면 firestore.exists() 를 씁니다.
+service firebase.storage {
+  match /b/{bucket}/o {
+    function schoolAccount() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email.matches('.*@example[.]hs[.]kr$');
+    }
+    function allowed() {
+      return schoolAccount() && (
+        request.auth.token.email in ['admin@example.hs.kr']
+        || firestore.exists(/databases/(default)/documents/members/$(request.auth.token.email)));
+    }
+    match /files/{fileId}/{name} {
+      allow read: if allowed();
+      allow write: if allowed() && request.resource.size < 50 * 1024 * 1024;
+      allow delete: if allowed();
+    }
+  }
+}
