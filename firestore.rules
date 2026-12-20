@@ -11,12 +11,12 @@ service cloud.firestore {
     function schoolAccount() {
       return request.auth != null
         && request.auth.token.email_verified == true
-        && email().matches('.*@example[.]hs[.]kr$');
+        && email().matches('.*@e-mirim[.]hs[.]kr$');
     }
 
     // ② 최초 관리자 (항상 관리자 권한)
     function isOwner() {
-      return schoolAccount() && email() in ['admin@example.hs.kr'];
+      return schoolAccount() && email() in ['ham@e-mirim.hs.kr'];
     }
 
     function memberPath() { return /databases/$(database)/documents/members/$(email()); }

@@ -6,11 +6,11 @@ service firebase.storage {
     function schoolAccount() {
       return request.auth != null
         && request.auth.token.email_verified == true
-        && request.auth.token.email.matches('.*@example[.]hs[.]kr$');
+        && request.auth.token.email.matches('.*@e-mirim[.]hs[.]kr$');
     }
     function allowed() {
       return schoolAccount() && (
-        request.auth.token.email in ['admin@example.hs.kr']
+        request.auth.token.email in ['ham@e-mirim.hs.kr']
         || firestore.exists(/databases/(default)/documents/members/$(request.auth.token.email)));
     }
     match /files/{fileId}/{name} {
