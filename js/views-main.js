@@ -1,9 +1,9 @@
 // 대시보드 · 사업/초기 계획 · 예산 변경 · 입금 · 지출
 import { store, state, views, actions, sum, ef, $, esc, won, parseWon, today, pct, D, byId, projName, itemLabel, short, badge, can, toast, fail,
-  render, go, table, opt, projOptions, codeOptions, itemOptions, openModal, openForm, docsPick, readDocsPick, attachIcons, exportXlsx } from './core.js';
-import { monthly, wishFit, adjTotals, fiscalMonths } from './calc.js';
-import { checkCode } from './costcodes.js';
-import { groupOf } from './edufine.js';
+  render, go, table, opt, projOptions, codeOptions, itemOptions, openModal, openForm, docsPick, readDocsPick, attachIcons, exportXlsx } from './core.js?v=2';
+import { monthly, wishFit, adjTotals, fiscalMonths } from './calc.js?v=2';
+import { checkCode } from './costcodes.js?v=2';
+import { groupOf } from './edufine.js?v=2';
 
 const extra = () => store.settings.extraCodes || [];
 const bar = (p, over) => `<div class="bar ${over ? 'over' : ''}" title="${p}%"><i style="width:${Math.min(100, Math.max(0, p))}%"></i></div>`;

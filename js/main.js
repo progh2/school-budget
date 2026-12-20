@@ -1,9 +1,9 @@
 // 시작점: 로그인 처리, 공통 틀, 이벤트 연결
-import { CONFIG } from './config.js';
-import { store, state, actions, render, go, $, esc, opt, toast, fail } from './core.js';
-import { fiscalYearOf } from './calc.js';
-import './views-main.js';
-import './views-more.js';
+import { CONFIG } from './config.js?v=2';
+import { store, state, actions, render, go, $, esc, opt, toast, fail } from './core.js?v=2';
+import { fiscalYearOf } from './calc.js?v=2';
+import './views-main.js?v=2';
+import './views-more.js?v=2';
 
 const NAV = [['dashboard', '대시보드'], ['projects', '사업 · 초기 계획'], ['adjust', '예산 변경'], ['deposits', '입금'], ['expenses', '지출'], ['wishes', '가상 계획'], ['docs', '공문 · 증빙'], ['edufine', '에듀파인 대조'], ['check', '비목 검증'], ['settings', '설정']];
 

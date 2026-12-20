@@ -1,5 +1,5 @@
 // 데이터 계층: Firebase(Firestore) 또는 체험 모드(localStorage/IndexedDB)
-import { CONFIG } from './config.js';
+import { CONFIG } from './config.js?v=2';
 
 export const COLS = ['projects', 'items', 'adjustments', 'deposits', 'expenses', 'wishes', 'docs', 'files', 'snapshots'];
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);

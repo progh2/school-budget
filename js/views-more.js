@@ -1,12 +1,12 @@
 // 가상 계획 · 공문/증빙 · 에듀파인 대조 · 비목 검증 · AI 입력 · 설정
 import { store, state, views, actions, sum, ef, $, esc, won, parseWon, today, fsize, D, byId, projName, itemLabel, short, badge, can, toast, fail,
-  render, go, table, opt, projOptions, codeOptions, itemOptions, openModal, openForm, attachIcons, latestSnapshot } from './core.js';
-import { wishFit } from './calc.js';
-import { checkCode, CODE_GROUPS } from './costcodes.js';
-import { parseEdufine, groupOf, groupLabel, norm, tagOf } from './edufine.js';
-import { PROVIDERS, getAI, setAI, hasAI, callAI, extractJSON, fileToB64 } from './ai.js';
-import { openAdjEditor } from './views-main.js';
-import { CONFIG } from './config.js';
+  render, go, table, opt, projOptions, codeOptions, itemOptions, openModal, openForm, attachIcons, latestSnapshot } from './core.js?v=2';
+import { wishFit } from './calc.js?v=2';
+import { checkCode, CODE_GROUPS } from './costcodes.js?v=2';
+import { parseEdufine, groupOf, groupLabel, norm, tagOf } from './edufine.js?v=2';
+import { PROVIDERS, getAI, setAI, hasAI, callAI, extractJSON, fileToB64 } from './ai.js?v=2';
+import { openAdjEditor } from './views-main.js?v=2';
+import { CONFIG } from './config.js?v=2';
 
 const extra = () => store.settings.extraCodes || [];
 const head = (title, tools = '', sub = '') => `<div class="page-head"><div><h2>${title}</h2>${sub ? `<p class="mute">${sub}</p>` : ''}</div><div class="toolbar">${tools}</div></div>`;

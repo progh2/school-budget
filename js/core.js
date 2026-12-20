@@ -1,8 +1,8 @@
 // 공용 상태·도구·모달·폼
-import { createStore } from './store.js';
-import { summarize, fiscalYearOf } from './calc.js';
-import { matchItems, stripTag } from './edufine.js';
-import { CODE_GROUPS, isKnownCode } from './costcodes.js';
+import { createStore } from './store.js?v=2';
+import { summarize, fiscalYearOf } from './calc.js?v=2';
+import { matchItems, stripTag } from './edufine.js?v=2';
+import { CODE_GROUPS, isKnownCode } from './costcodes.js?v=2';
 
 export const store = createStore();
 export const state = {
